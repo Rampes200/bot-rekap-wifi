@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+O365
+pandas
+openpyxl
+reportlab
+pypdf
